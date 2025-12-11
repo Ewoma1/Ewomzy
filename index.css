@@ -1,0 +1,331 @@
+/* Global styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f5f5f5;
+    color: #222;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Top bar */
+.top-bar {
+    background-color: #0f3c85; /* eBay-like blue */
+    color: #fff;
+    padding: 10px 0;
+}
+
+.top-bar-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* Logo */
+.logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+.logo-main {
+    color: #ffe000;
+}
+
+.logo-sub {
+    color: #fff;
+}
+
+/* Search bar */
+.search-bar {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.search-bar input {
+    flex: 1;
+    padding: 8px 10px;
+    border-radius: 4px;
+    border: none;
+}
+
+.search-bar button {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    background-color: #ffe000;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Top navigation */
+.top-nav {
+    display: flex;
+    gap: 15px;
+    font-size: 0.9rem;
+}
+
+.top-nav a {
+    color: #fff;
+    font-weight: 500;
+}
+
+/* Category bar */
+.category-bar {
+    background-color: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+.categories {
+    display: flex;
+    gap: 15px;
+    padding: 10px 0;
+    font-size: 0.9rem;
+}
+
+.categories a {
+    color: #333;
+}
+
+.categories a:hover {
+    text-decoration: underline;
+}
+
+/* Hero section */
+.hero {
+    background-color: #e3f2ff;
+    padding: 30px 0;
+}
+
+.hero-inner {
+    display: flex;
+    gap: 30px;
+    align-items: stretch;
+}
+
+/* Left hero text */
+.hero-text {
+    flex: 2;
+}
+
+.hero-text h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.hero-text p {
+    margin-bottom: 20px;
+    max-width: 450px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 4px;
+    font-size: 0.95rem;
+}
+
+.btn.primary {
+    background-color: #0f3c85;
+    color: #fff;
+}
+
+.btn.secondary {
+    background-color: #fff;
+    color: #0f3c85;
+    border: 1px solid #0f3c85;
+}
+
+/* Right hero banner (this is the aligned right card) */
+.hero-banner {
+    flex: 1.2;
+    display: flex;
+    justify-content: flex-end;  /* pushes the card to the right */
+    align-items: stretch;
+}
+
+.hero-card {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    width: 100%;
+    max-width: 280px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.hero-card h3 {
+    margin-bottom: 8px;
+}
+
+.hero-card p {
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+}
+
+.hero-card ul {
+    list-style: disc inside;
+    font-size: 0.9rem;
+}
+
+/* Section heading */
+.section-heading {
+    margin-top: 30px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+}
+
+.section-heading h2 {
+    font-size: 1.3rem;
+}
+
+.view-all {
+    font-size: 0.9rem;
+    color: #0f3c85;
+}
+
+/* Product grid */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.product-card {
+    background-color: #fff;
+    border-radius: 6px;
+    padding: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.product-image {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+.product-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;      /* allows full-card clicking */
+}
+
+.product-link:hover .product-card {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+    transition: 0.25s;
+}
+
+.placeholder-img {
+    background: linear-gradient(135deg, #ccc, #eee);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #555;
+    font-size: 0.9rem;
+}
+
+.product-title {
+    font-size: 0.95rem;
+    margin-bottom: 5px;
+}
+
+.product-price {
+    color: #0f3c85;
+    font-weight: bold;
+    margin-bottom: 3px;
+}
+
+.product-seller {
+    font-size: 0.8rem;
+    color: #555;
+}
+
+/* Category grid */
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 10px;
+    margin-bottom: 40px;
+}
+
+.category-card {
+    background-color: #fff;
+    padding: 18px;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 1rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+.category-card:hover {
+    background-color: #0f3c85;        /* eBay blue */
+    color: white;                     /* text turns white */
+    transform: translateY(-5px);      /* lifts up smoothly */
+    box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+/* Footer */
+.footer {
+    background-color: #222;
+    color: #ccc;
+    padding: 20px 0;
+    margin-top: 20px;
+}
+
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    font-size: 0.85rem;
+}
+
+.footer-links {
+    display: flex;
+    gap: 15px;
+}
+
+.footer-links a {
+    color: #ccc;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .top-bar-inner {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-inner {
+        flex-direction: column;
+    }
+
+    .hero-banner {
+        justify-content: flex-start;
+        margin-top: 20px;
+    }
+}
